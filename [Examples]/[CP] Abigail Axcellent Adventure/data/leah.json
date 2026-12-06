@@ -44,38 +44,50 @@
             "FrameLength": 4,
             "Interval": 175,
             "Anchors": [
+              // {
+              //   "Mode": "Stone",
+              //   "Range": 300
+              // },
+              // {
+              //   "Mode": "Twig",
+              //   "Range": 300
+              // },
+              // {
+              //   "Mode": "Weed",
+              //   "Range": 300
+              // },
+              // {
+              //   "Mode": "DigSpot",
+              //   "Range": 300
+              // },
+              // {
+              //   "Mode": "Forage",
+              //   "Range": 300
+              // },
+              // {
+              //   "Mode": "Crop",
+              //   "Range": 300
+              // },
               {
-                "Mode": "Stone",
-                "Range": 300
-              },
-              {
-                "Mode": "Twig",
-                "Range": 300
-              },
-              {
-                "Mode": "Weed",
-                "Range": 300
-              },
-              {
-                "Mode": "DigSpot",
-                "Range": 300
-              },
-              {
-                "Mode": "Forage",
-                "Range": 300
-              },
-              {
-                "Mode": "Crop",
-                "Range": 300
-              },
-              {
+                "Id": "Shakeable",
                 "Mode": "Shakeable",
-                "Range": 300
+                "Range": 640,
+                "StopRange": 32,
+                "Filters": [
+                  "FruitTree",
+                  "Bush"
+                ]
               },
               {
-                "Mode": "FarmAnimal",
-                "Range": 300
+                "Id": "Owner",
+                "Mode": "Owner",
+                "Range": "160",
+                "StopRange": "128"
               }
+              // {
+              //   "Mode": "FarmAnimal",
+              //   "Range": 300
+              // }
             ],
             "Args": {
               "Velocity": -1
@@ -146,15 +158,15 @@
               //     "HarvestTo": "{{L@HarvestTo}}"
               //   },
               // },
-              // {
-              //   "AbilityClass": "HarvestShakeable",
-              //   "Proc": "Timer",
-              //   "ProcTimer": 1000,
-              //   "Args": {
-              //     "Range": 1,
-              //     "HarvestTo": "{{L@HarvestTo}}"
-              //   },
-              // },
+              {
+                "AbilityClass": "HarvestShakeable",
+                "Proc": "Timer",
+                "ProcTimer": 1000,
+                "Args": {
+                  "Range": 1,
+                  "HarvestTo": "{{L@HarvestTo}}"
+                },
+              },
               // {
               //   "AbilityClass": "PetFarmAnimal",
               //   "Proc": "Timer",

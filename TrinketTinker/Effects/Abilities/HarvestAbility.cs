@@ -483,6 +483,7 @@ public sealed class HarvestShakeableAbility(TrinketTinkerEffect effect, AbilityD
             // size 4 is walnut bushes, ban
             Bush bush => (filters?.Contains(BUSH) ?? true)
                 && bush.size.Value != 4
+                && !bush.townBush.Value
                 && bush.inBloom()
                 && (bush.readyForHarvest() || InBloomBBM(bush)),
             Tree tree => (filters?.Contains(TREE) ?? true)
