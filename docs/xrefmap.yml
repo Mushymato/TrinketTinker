@@ -4798,19 +4798,19 @@ references:
   isSpec: "True"
   fullName: TrinketTinker.Effects.Support.ProcEventArgs.Time
   nameWithType: ProcEventArgs.Time
-- uid: TrinketTinker.Effects.Support.ProcEventArgs.TriggerArgs
-  name: TriggerArgs
-  href: api/TrinketTinker.Effects.Support.ProcEventArgs.html#TrinketTinker_Effects_Support_ProcEventArgs_TriggerArgs
-  commentId: P:TrinketTinker.Effects.Support.ProcEventArgs.TriggerArgs
-  fullName: TrinketTinker.Effects.Support.ProcEventArgs.TriggerArgs
-  nameWithType: ProcEventArgs.TriggerArgs
-- uid: TrinketTinker.Effects.Support.ProcEventArgs.TriggerArgs*
-  name: TriggerArgs
-  href: api/TrinketTinker.Effects.Support.ProcEventArgs.html#TrinketTinker_Effects_Support_ProcEventArgs_TriggerArgs_
-  commentId: Overload:TrinketTinker.Effects.Support.ProcEventArgs.TriggerArgs
+- uid: TrinketTinker.Effects.Support.ProcEventArgs.TriggerAbilityIds
+  name: TriggerAbilityIds
+  href: api/TrinketTinker.Effects.Support.ProcEventArgs.html#TrinketTinker_Effects_Support_ProcEventArgs_TriggerAbilityIds
+  commentId: P:TrinketTinker.Effects.Support.ProcEventArgs.TriggerAbilityIds
+  fullName: TrinketTinker.Effects.Support.ProcEventArgs.TriggerAbilityIds
+  nameWithType: ProcEventArgs.TriggerAbilityIds
+- uid: TrinketTinker.Effects.Support.ProcEventArgs.TriggerAbilityIds*
+  name: TriggerAbilityIds
+  href: api/TrinketTinker.Effects.Support.ProcEventArgs.html#TrinketTinker_Effects_Support_ProcEventArgs_TriggerAbilityIds_
+  commentId: Overload:TrinketTinker.Effects.Support.ProcEventArgs.TriggerAbilityIds
   isSpec: "True"
-  fullName: TrinketTinker.Effects.Support.ProcEventArgs.TriggerArgs
-  nameWithType: ProcEventArgs.TriggerArgs
+  fullName: TrinketTinker.Effects.Support.ProcEventArgs.TriggerAbilityIds
+  nameWithType: ProcEventArgs.TriggerAbilityIds
 - uid: TrinketTinker.Effects.Support.ProcEventArgs.TriggerContext
   name: TriggerContext
   href: api/TrinketTinker.Effects.Support.ProcEventArgs.html#TrinketTinker_Effects_Support_ProcEventArgs_TriggerContext
